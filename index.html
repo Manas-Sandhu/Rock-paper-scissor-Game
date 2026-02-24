@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RPS Arena</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1>⚔ RPS SHOWDOWN ⚔</h1>
+
+    <div id="scorecard">
+      <div class="score-box">
+        <h2>PLAYER</h2>
+        <span id="userScore">0</span>
+      </div>
+      <div class="score-box">
+        <h2>AI OPPONENT</h2>
+        <span id="compScore">0</span>
+      </div>
+    </div>
+
+    <div class="button-container">
+      <button id="rock">🪨 Rock</button>
+      <button id="paper">📜 Paper</button>
+      <button id="scissor">✂ Scissors</button>
+    </div>
+
+    <div id="log">First to 3 wins the match!</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
